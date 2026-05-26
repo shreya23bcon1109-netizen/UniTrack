@@ -1,0 +1,148 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: linear-gradient(to right, #e3f2fd, #f9fbfc);
+}
+
+/* background image overlay */
+body::before {
+  content: "";
+  background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') no-repeat center;
+  background-size: cover;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  opacity: 0.08;   /* 🔥 subtle look */
+  z-index: -1;
+}
+/* HEADER */
+.main-title {
+  background: #2c3e50;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  width: 350px;
+  margin: 60px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* INPUTS */
+input, select {
+  width: 90%;
+  padding: 8px;
+  margin: 5px;
+}
+
+/* BUTTONS (main) */
+button {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: none;
+  background: #34495e;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2c3e50;
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+  background: #7f8c8d;
+  color: white;
+}
+
+.register-btn:hover {
+  background: #7f8c8d;
+}
+
+/* SEARCH BAR */
+.top-bar {
+  width: 60%;
+  margin: 20px auto;
+  display: flex;
+  gap: 10px;
+}
+
+.top-bar input,
+.top-bar select {
+  flex: 1;
+  padding: 8px;
+}
+
+.top-bar button {
+  width: 100px;
+}
+
+/* CARDS */
+.card-container {
+  width: 60%;
+  margin: 20px auto;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+/* CARD BUTTONS */
+.card-btns button {
+  width: 80px;
+  margin-right: 5px;
+}
+
+/* EDIT / DELETE */
+.edit-btn {
+  background: #3498db;
+}
+
+.edit-btn:hover {
+  background: #2980b9;
+}
+
+.delete-btn {
+  background: #bdc3c7;
+  color: black;
+}
+
+.delete-btn:hover {
+  background: #95a5a6;
+}
+
+/* LOGOUT */
+.logout-link {
+  color: #e74c3c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logout-link:hover {
+  text-decoration: underline;
+}
+
+.container button {
+  margin: 5px 0;
+}
+
+.login-btn,
+.register-btn {
+  margin-top: 4px;   /* reduce gap */
+}
